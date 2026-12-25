@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achha Hai Films — Video Editor Portfolio, Surat</title>
+<meta name="description" content="Professional video editor portfolio. Reels, brand ads, automotive, food and event films. Hire me on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070707;--card:#111;--lime:#c8f31d;--red:#ff3b30;--text:#f5f5f0;--muted:#a7a7a0;--line:rgba(255,255,255,.12)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+#bg3d{position:fixed;inset:0;z-index:0;opacity:.85;pointer-events:none}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 20px 110px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:"Bebas Neue";font-size:30px;letter-spacing:2px}.logo span{color:var(--lime)}
+.navlinks{display:flex;gap:22px;font-size:14px;font-weight:600}.navlinks a{color:var(--text);text-decoration:none}
+@media(max-width:640px){.navlinks{display:none}}
+.hero{padding:56px 0 30px;text-align:left}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.04)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-family:"Bebas Neue";font-size:clamp(64px,13vw,150px);line-height:.92;letter-spacing:1px;margin:22px 0 6px}
+h1 .lime{color:var(--lime)}h1 .outline{color:transparent;-webkit-text-stroke:2px var(--text)}
+.sub{color:var(--muted);font-size:clamp(16px,2.4vw,20px);max-width:640px;line-height:1.55}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;transition:.25s;border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.05)}
+.btn:hover{transform:translateY(-3px)}
+.btn.primary{background:var(--lime);color:#0a0f00;border-color:var(--lime);box-shadow:0 12px 34px rgba(200,243,29,.28)}
+.btn.red{background:var(--red);color:#fff;border-color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 8px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{border:1px solid var(--line);border-radius:18px;padding:20px;background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.stat b{font-family:"Bebas Neue";font-size:42px;color:var(--lime);display:block;line-height:1}
+.stat span{color:var(--muted);font-size:13px;font-weight:600}
+.timeline{display:flex;gap:6px;margin:36px 0 6px;overflow:hidden}
+.clip{height:54px;border-radius:8px;flex:1;background:linear-gradient(135deg,#2a2f14,#151515);border:1px solid var(--line);position:relative;overflow:hidden}
+.clip:nth-child(3n){background:linear-gradient(135deg,#3a1414,#151515)}.clip:nth-child(4n){background:linear-gradient(135deg,#14202e,#151515)}
+.clip::after{content:"";position:absolute;inset:auto 6px 6px 6px;height:4px;border-radius:2px;background:rgba(255,255,255,.35)}
+h2{font-family:"Bebas Neue";font-size:clamp(40px,7vw,64px);letter-spacing:1px;margin:64px 0 8px}
+h2 span{color:var(--lime)}
+.lead{color:var(--muted);max-width:620px;line-height:1.55}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+.filter{padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);font-weight:700;cursor:pointer;font-size:14px;transition:.2s}
+.filter.active{background:var(--lime);color:#0a0f00;border-color:var(--lime)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--card);cursor:pointer;transition:.3s;position:relative}
+.card:hover{transform:translateY(-6px) rotate(-.4deg);border-color:rgba(200,243,29,.55);box-shadow:0 22px 44px rgba(0,0,0,.55)}
+.card img{width:100%;aspect-ratio:9/13;object-fit:cover;display:block;filter:saturate(1.05)}
+.card .meta{padding:15px 16px 17px}
+.card h3{font-size:16px;margin-bottom:5px}
+.card p{color:var(--muted);font-size:13px;font-weight:600}
+.play{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;background:var(--lime);color:#0a0f00;display:grid;place-items:center;font-size:17px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.dur{position:absolute;top:16px;left:14px;background:rgba(0,0,0,.65);padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.service{border:1px solid var(--line);border-radius:20px;padding:26px;background:rgba(255,255,255,.04)}
+.service h3{font-size:19px;margin-bottom:9px}.service p{color:var(--muted);line-height:1.55;font-size:14.5px}
+.service .price{color:var(--lime);font-weight:800;margin-top:16px}
+.final{text-align:center;border:1px solid rgba(200,243,29,.4);border-radius:28px;padding:54px 24px;margin-top:70px;background:radial-gradient(600px 260px at 50% 0%,rgba(200,243,29,.16),transparent),rgba(255,255,255,.03)}
+.final h2{margin-top:0}
+footer{color:var(--muted);text-align:center;padding:36px 0 6px;font-size:13.5px}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:50;display:flex;gap:8px;background:rgba(14,14,14,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:8px;box-shadow:0 18px 44px rgba(0,0,0,.6)}
+.dock a{color:var(--text);text-decoration:none;font-weight:800;font-size:14px;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.dock a.hot{background:var(--lime);color:#0a0f00}
+dialog{border:none;padding:0;background:transparent;max-width:min(440px,94vw);margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
+.player{background:#0d0d0d;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.player video{width:100%;max-height:74vh;display:block;background:#000}
+.player .bar{display:flex;justify-content:space-between;align-items:center;padding:15px 18px;gap:12px}
+.player h3{font-size:16px}
+.close{background:var(--red);color:#fff;border:none;width:38px;height:38px;border-radius:50%;font-size:17px;cursor:pointer;flex:none}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+
+/* ===== Remotion-style frame layout + 3D UI ===== */
+.hud{position:fixed;top:14px;right:14px;z-index:60;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:1px;color:var(--lime);background:rgba(10,10,10,.72);border:1px solid rgba(200,243,29,.35);border-radius:10px;padding:8px 12px;backdrop-filter:blur(8px)}
+.hud b{color:#fff}
+.scrub{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--lime),var(--red));z-index:70;width:0}
+.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+@media(max-width:860px){.heroGrid{grid-template-columns:1fr}}
+.stage{perspective:1200px;height:520px;position:relative}
+@media(max-width:860px){.stage{height:440px}}
+.ring3d{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.frameCard{position:absolute;left:50%;top:50%;width:210px;height:360px;margin:-180px 0 0 -105px;border-radius:16px;overflow:hidden;border:2px solid rgba(255,255,255,.25);box-shadow:0 30px 60px rgba(0,0,0,.65);backface-visibility:hidden;background:#111}
+.frameCard img{width:100%;height:100%;object-fit:cover;display:block}
+.frameCard .tc{position:absolute;left:10px;bottom:10px;font-family:ui-monospace,monospace;font-size:11px;background:rgba(0,0,0,.7);color:var(--lime);padding:4px 8px;border-radius:6px}
+.frameCard::before,.frameCard::after{content:"";position:absolute;left:0;right:0;height:16px;background-image:radial-gradient(circle,#000 4px,transparent 4.5px);background-size:22px 16px;background-color:rgba(255,255,255,.92);z-index:2}
+.frameCard::before{top:0}.frameCard::after{bottom:0}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;margin:40px -20px 0;transform:rotate(-1.2deg);background:var(--lime)}
+.marquee div{display:flex;gap:34px;width:max-content;animation:mq 18s linear infinite;font-family:"Bebas Neue";font-size:26px;letter-spacing:2px;color:#0a0f00;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.card{transform-style:preserve-3d}
+.card .sprocket{height:15px;background-image:radial-gradient(circle,#070707 3.5px,transparent 4px);background-size:20px 15px;background-color:#e8e8e0}
+.card .frameNo{font-family:ui-monospace,monospace;color:var(--lime);font-size:11px;letter-spacing:1px}
+.card img{transition:transform .6s cubic-bezier(.2,.9,.25,1.2)}
+.card:hover img{transform:scale(1.07)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45),transparent 70%);transform:translateX(-120%);transition:.6s}
+.btn:hover::after{transform:translateX(120%)}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
+</style>
+</head>
+<body>
+<div class="scrub" id="scrub"></div><div class="hud">● REC&nbsp; FRAME <b id="frameNo">0000</b> · 30 FPS · <b id="tc">00:00:00:00</b></div><canvas id="bg3d"></canvas><div class="grain"></div>
+<div class="wrap">
+<nav>
+  <div class="logo" id="logo">YOUR<span>NAME</span></div>
+  <div class="navlinks"><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero"><div class="heroGrid"><div>
+  <span class="badge"><span class="dot"></span> Available for new projects · Surat, Gujarat</span>
+  <h1>VIDEO<br><span class="lime">EDITOR</span> <span class="outline">&amp; FILM</span><br>MAKER</h1>
+  <p class="sub">I turn raw footage into scroll-stopping Reels, brand ads and event films — fast cuts, clean colour, sound that hits. Automotive, food, events and lifestyle.</p>
+  <div class="cta">
+    <a class="btn primary" id="ctaWhats" href="#" target="_blank" rel="noopener">💬 Hire Me on WhatsApp</a>
+    <a class="btn" href="#work">▶ Watch My Work</a>
+    <a class="btn" id="ctaInsta" href="#" target="_blank" rel="noopener">@achahai.films</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>15+</b><span>Films in this portfolio</span></div>
+    <div class="stat"><b>4</b><span>Industries — auto, food, events, lifestyle</span></div>
+    <div class="stat"><b>24–48h</b><span>Typical Reel delivery</span></div>
+    <div class="stat"><b>9:16</b><span>Reels-first, ads-ready</span></div>
+  </div>
+  <div class="stage" id="stage"><div class="ring3d" id="ring3d"></div></div>
+</div></div>
+<div class="timeline" aria-hidden="true">
+    <div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+<section id="work">
+  <h2>SELECTED <span>WORK</span></h2>
+  <p class="lead">Tap any film to play it here. Videos load only when you tap — the page stays fast even on mobile data.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="services">
+  <h2>WHAT I <span>EDIT</span></h2>
+  <div class="services">
+    <div class="service reveal"><h3>🚗 Automotive Films</h3><p>Delivery celebrations, unveils and showroom showcases that make buyers feel the moment.</p><div class="price">Ask for price →</div></div>
+    <div class="service reveal"><h3>🍽️ Food &amp; Restaurant Reels</h3><p>Menu heroes, kitchen energy and cafe vibes, cut to music with bold title design.</p><div class="price">Ask for price →</div></div>
+    <div class="service reveal"><h3>🎉 Events &amp; Festivals</h3><p>Navratri, stage shows and felicitations — crowd energy, colour and rhythm.</p><div class="price">Ask for price →</div></div>
+    <div class="service reveal"><h3>📱 Ads &amp; Social Content</h3><p>Hook-first vertical ads and monthly content packs for brands that post every week.</p><div class="price">Ask for price →</div></div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <h2>LET'S MAKE YOUR<br><span>NEXT FILM</span></h2>
+  <p class="lead" style="margin:0 auto">Send your raw footage or just your idea. First reply within a few hours.</p>
+  <div class="cta" style="justify-content:center">
+    <a class="btn primary" id="ctaWhats2" href="#" target="_blank" rel="noopener">💬 Start on WhatsApp</a>
+    <a class="btn red" id="ctaCall" href="#">📞 Call 81558 70139</a>
+    <a class="btn" id="ctaMail" href="#">✉️ slwork2703@gmail.com</a>
+  </div>
+</section>
+<footer>© <span id="year"></span> <span id="footName">Your Name</span> · Video Editor · Made with cuts, colour &amp; sound</footer>
+</div>
+
+<div class="dock">
+  <a href="#work">Work</a><a href="#services">Services</a><a class="hot" id="dockWhats" href="#" target="_blank" rel="noopener">Hire Me</a>
+</div>
+
+<dialog id="dlg"><div class="player">
+  <video id="vid" controls playsinline preload="none"></video>
+  <div class="bar"><h3 id="vidTitle"></h3><button class="close" id="closeBtn" aria-label="Close">✕</button></div>
+</div></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ===== EDIT ONLY THIS BLOCK TO CUSTOMIZE ===== */
+const CONFIG = {
+  name: "Achha Hai Films",       // brand name
+  whatsapp: "918155870139",     // country code + number, digits only
+  instagram: "achahai.films",   // without @
+  call: "+918155870139",
+  email: "slwork2703@gmail.com",
+  location: "Surat, Gujarat"
+};
+/* ============================================ */
+const VIDEOS = [
+ {title:"Car Delivery Celebration",cat:"Automotive",dur:"0:51",src:"videos/video-01.mp4",poster:"thumbs/video-01.jpg"},
+ {title:"Luxury Car Showcase",cat:"Automotive",dur:"0:52",src:"videos/video-02.mp4",poster:"thumbs/video-02.jpg"},
+ {title:"MG Showcase Close-Up",cat:"Automotive",dur:"0:52",src:"videos/video-03.mp4",poster:"thumbs/video-03.jpg"},
+ {title:"Red SUV Delivery",cat:"Automotive",dur:"0:35",src:"videos/video-04.mp4",poster:"thumbs/video-04.jpg"},
+ {title:"Toyota Delivery Day",cat:"Automotive",dur:"0:51",src:"videos/video-05.mp4",poster:"thumbs/video-05.jpg"},
+ {title:"New Car Unveil",cat:"Automotive",dur:"0:28",src:"videos/video-06.mp4",poster:"thumbs/video-06.jpg"},
+ {title:"Super Sandwich Co. Crew Reel",cat:"Food",dur:"0:17",src:"videos/video-07.mp4",poster:"thumbs/video-07.jpg"},
+ {title:"Nandi Food Reel",cat:"Food",dur:"0:22",src:"videos/video-08.mp4",poster:"thumbs/video-08.jpg"},
+ {title:"Celebration Cake Reel",cat:"Food",dur:"0:33",src:"videos/video-09.mp4",poster:"thumbs/video-09.jpg"},
+ {title:"Creator Title Reel",cat:"Food",dur:"0:18",src:"videos/video-10.mp4",poster:"thumbs/video-10.jpg"},
+ {title:"Navratri Stage Highlights",cat:"Events",dur:"0:12",src:"videos/video-11.mp4",poster:"thumbs/video-11.jpg"},
+ {title:"Navratri Live Crowd",cat:"Events",dur:"0:19",src:"videos/video-12.mp4",poster:"thumbs/video-12.jpg"},
+ {title:"Pathujan Festival Drums",cat:"Events",dur:"0:22",src:"videos/video-13.mp4",poster:"thumbs/video-13.jpg"},
+ {title:"Award Felicitation",cat:"Events",dur:"0:43",src:"videos/video-14.mp4",poster:"thumbs/video-14.jpg"},
+ {title:"Beach Travel Reel",cat:"Lifestyle",dur:"0:31",src:"videos/video-15.mp4",poster:"thumbs/video-15.jpg"}
+];
+const wa = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent("Hi " + CONFIG.name + ", I saw your portfolio and I want a video edited.");
+["ctaWhats","ctaWhats2","dockWhats"].forEach(id=>document.getElementById(id).href=wa);
+document.getElementById("ctaInsta").href="https://instagram.com/"+CONFIG.instagram;
+document.getElementById("ctaCall").href="tel:"+CONFIG.call;
+document.getElementById("ctaMail").href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Video editing enquiry — Achha Hai Films");
+document.getElementById("footName").textContent=CONFIG.name;
+document.getElementById("year").textContent=new Date().getFullYear();
+const parts=CONFIG.name.trim().split(/\s+/);
+document.getElementById("logo").innerHTML=(parts[0]||"YOUR").toUpperCase()+"<span>"+(parts.slice(1).join(" ")||"NAME").toUpperCase()+"</span>";
+
+const grid=document.getElementById("grid"), filters=document.getElementById("filters");
+const cats=["All",...new Set(VIDEOS.map(v=>v.cat))];
+cats.forEach((c,i)=>{
+  const b=document.createElement("button");b.className="filter"+(i?"":" active");b.textContent=c;
+  b.onclick=()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");render(c)};
+  filters.appendChild(b);
+});
+function render(cat){
+  grid.innerHTML="";
+  VIDEOS.filter(v=>cat==="All"||v.cat===cat).forEach(v=>{
+    const card=document.createElement("article");card.className="card reveal in";
+    card.innerHTML=`<img loading="lazy" src="${v.poster}" alt="${v.title}"><span class="dur">${v.dur}</span><span class="play">▶</span><div class="meta"><h3>${v.title}</h3><p>${v.cat} · Tap to play</p></div>`;
+    card.onclick=()=>openPlayer(v);
+    grid.appendChild(card);
+  });
+}
+render("All");
+const dlg=document.getElementById("dlg"), vid=document.getElementById("vid");
+function openPlayer(v){
+  document.getElementById("vidTitle").textContent=v.title;
+  vid.poster=v.poster; vid.src=v.src; dlg.showModal(); vid.play().catch(()=>{});
+}
+function closePlayer(){vid.pause();vid.removeAttribute("src");vid.load();dlg.close()}
+document.getElementById("closeBtn").onclick=closePlayer;
+dlg.addEventListener("click",e=>{if(e.target===dlg)closePlayer()});
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* ===== Three.js FULL 3D background =====
+   Floating film frames with real poster textures, particle field,
+   glowing rings, fog, mouse parallax + scroll camera push-in.
+   Falls back gracefully if WebGL/CDN is unavailable. */
+let mx=.5,my=.5;
+addEventListener("pointermove",e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight});
+(function initThree(){
+  const canvas=document.getElementById("bg3d");
+  if(!window.THREE||matchMedia("(prefers-reduced-motion: reduce)").matches){canvas.style.display="none";return}
+  let renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true})}catch(e){canvas.style.display="none";return}
+  const isMobile=innerWidth<720;
+  renderer.setPixelRatio(Math.min(devicePixelRatio,isMobile?1.5:2));
+  renderer.setSize(innerWidth,innerHeight);
+  const scene=new THREE.Scene();
+  scene.fog=new THREE.FogExp2(0x070707,0.028);
+  const camera=new THREE.PerspectiveCamera(58,innerWidth/innerHeight,.1,100);
+  camera.position.set(0,0,14);
+  scene.add(new THREE.AmbientLight(0xffffff,.85));
+  const limeLight=new THREE.PointLight(0xc8f31d,1.6,40);limeLight.position.set(6,4,6);scene.add(limeLight);
+  const redLight=new THREE.PointLight(0xff3b30,1.1,40);redLight.position.set(-7,-3,5);scene.add(redLight);
+
+  /* floating film frames with poster textures */
+  const frames=new THREE.Group();scene.add(frames);
+  const loader=new THREE.TextureLoader();
+  const posterNums=[1,2,3,5,6,8,11,13,14,15];
+  posterNums.forEach((n,i)=>{
+    const tex=loader.load("thumbs/video-"+String(n).padStart(2,"0")+".jpg");
+    const mat=new THREE.MeshBasicMaterial({map:tex,transparent:true,opacity:.5,side:THREE.DoubleSide});
+    const plane=new THREE.Mesh(new THREE.PlaneGeometry(1.7,2.9),mat);
+    const edge=new THREE.LineSegments(
+      new THREE.EdgesGeometry(plane.geometry),
+      new THREE.LineBasicMaterial({color:i%3?0xc8f31d:0xff3b30,transparent:true,opacity:.75}));
+    const holder=new THREE.Group();holder.add(plane);holder.add(edge);
+    const angle=(i/posterNums.length)*Math.PI*2;
+    holder.position.set(Math.cos(angle)*(isMobile?5.2:7.4),(Math.random()-.5)*6.4,Math.sin(angle)*4.2-3.2);
+    holder.rotation.y=-angle+Math.PI/2;
+    holder.userData={baseY:holder.position.y,speed:.35+Math.random()*.55,phase:Math.random()*Math.PI*2,spin:(Math.random()-.5)*.12};
+    frames.add(holder);
+  });
+
+  /* particle field */
+  const count=isMobile?700:1600,pos=new Float32Array(count*3),col=new Float32Array(count*3);
+  const palette=[[1,1,1],[.78,.95,.11],[1,.23,.19]];
+  for(let i=0;i<count;i++){
+    pos[i*3]=(Math.random()-.5)*34;pos[i*3+1]=(Math.random()-.5)*20;pos[i*3+2]=(Math.random()-.5)*16-2;
+    const c=palette[Math.random()<.72?0:(Math.random()<.6?1:2)];
+    col[i*3]=c[0];col[i*3+1]=c[1];col[i*3+2]=c[2];
+  }
+  const pGeo=new THREE.BufferGeometry();
+  pGeo.setAttribute("position",new THREE.BufferAttribute(pos,3));
+  pGeo.setAttribute("color",new THREE.BufferAttribute(col,3));
+  const particles=new THREE.Points(pGeo,new THREE.PointsMaterial({size:.055,vertexColors:true,transparent:true,opacity:.85}));
+  scene.add(particles);
+
+  /* glowing rings */
+  const rings=[];
+  [[5.6,0xc8f31d,.5],[7.4,0xff3b30,.32],[9.2,0xffffff,.18]].forEach(([r,c,o],i)=>{
+    const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.022,10,140),
+      new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:o}));
+    ring.position.z=-5-i*1.4;ring.rotation.x=1.15+i*.22;scene.add(ring);rings.push(ring);
+  });
+
+  let camX=0,camY=0;
+  const clock=new THREE.Clock();
+  (function animate(){
+    const t=clock.getElapsedTime();
+    frames.rotation.y=t*.07;
+    frames.children.forEach(h=>{
+      h.position.y=h.userData.baseY+Math.sin(t*h.userData.speed+h.userData.phase)*.42;
+      h.rotation.z=Math.sin(t*.4+h.userData.phase)*.08;
+      h.rotation.y+=h.userData.spin*.0022;
+    });
+    particles.rotation.y=t*.018;particles.rotation.x=Math.sin(t*.05)*.05;
+    rings.forEach((r,i)=>{r.rotation.z=t*(.05+i*.03)*(i%2?-1:1);r.rotation.x=1.15+i*.22+Math.sin(t*.3+i)*.12});
+    const max=document.documentElement.scrollHeight-innerHeight;
+    const scrollP=max>0?scrollY/max:0;
+    camX+=((mx-.5)*2.6-camX)*.045;
+    camY+=((.5-my)*1.7-scrollP*2.4-camY)*.045;
+    camera.position.x=camX;camera.position.y=camY;
+    camera.position.z=14-scrollP*3.4;
+    camera.lookAt(0,0,-2);
+    limeLight.position.x=Math.sin(t*.6)*8;
+    redLight.position.y=Math.cos(t*.5)*5;
+    renderer.render(scene,camera);
+    requestAnimationFrame(animate);
+  })();
+  addEventListener("resize",()=>{
+    camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth,innerHeight);
+  });
+})();
+
+/* ===== Remotion-style frame engine (30fps, spring + interpolate) =====
+   Same mental model as Remotion: useCurrentFrame(), spring(), interpolate(),
+   Sequence timing — implemented in vanilla JS so GitHub Pages stays one file. */
+const FPS=30, startTime=performance.now();
+const interpolate=(f,a,b,x,y)=>{const t=Math.min(1,Math.max(0,(f-a)/(b-a)));return x+(y-x)*t};
+const spring=(f,delay=0,stiff=90,damp=14)=>{const t=Math.max(0,(f-delay)/FPS);
+  return 1-Math.exp(-damp*t/2)*(Math.cos(Math.sqrt(Math.max(1,stiff-damp*damp/4))*t)+
+  (damp/2/Math.sqrt(Math.max(1,stiff-damp*damp/4)))*Math.sin(Math.sqrt(Math.max(1,stiff-damp*damp/4))*t))};
+const pad=(n,l=2)=>String(n).padStart(l,"0");
+function timecode(frame){const s=Math.floor(frame/FPS);
+  return pad(Math.floor(s/3600))+":"+pad(Math.floor(s/60)%60)+":"+pad(s%60)+":"+pad(frame%FPS)}
+
+/* 3D frame ring in hero — posters as film frames, Remotion Sequence rotation */
+const ring=document.getElementById("ring3d");
+const ringPosters=[1,3,8,11,6,13,2,15];
+ringPosters.forEach((n,i)=>{
+  const d=document.createElement("div");d.className="frameCard";
+  d.innerHTML=`<img src="thumbs/video-${pad(n)}.jpg" alt=""><span class="tc">SCENE ${pad(i+1)} · TC ${timecode(i*90)}</span>`;
+  d.style.transform=`rotateY(${i*(360/ringPosters.length)}deg) translateZ(330px)`;
+  ring.appendChild(d);
+});
+let dragX=0,dragging=false,lastX=0,vel=0.25;
+const stage=document.getElementById("stage");
+stage.addEventListener("pointerdown",e=>{dragging=true;lastX=e.clientX});
+addEventListener("pointerup",()=>dragging=false);
+addEventListener("pointermove",e=>{if(dragging){vel=(e.clientX-lastX)*0.06;dragX+=vel;lastX=e.clientX}});
+
+/* marquee content */
+const words="REELS ✦ ADS ✦ AUTOMOTIVE ✦ FOOD ✦ EVENTS ✦ COLOUR GRADE ✦ SOUND DESIGN ✦ ";
+document.getElementById("mq").innerHTML="<span>"+words.repeat(3)+"</span><span>"+words.repeat(3)+"</span>";
+
+/* film-frame chrome on gallery cards */
+const _render=render;
+render=function(cat){_render(cat);
+  document.querySelectorAll("#grid .card").forEach((card,i)=>{
+    const top=document.createElement("div");top.className="sprocket";card.prepend(top);
+    const bot=document.createElement("div");bot.className="sprocket";card.appendChild(bot);
+    const meta=card.querySelector(".meta p");
+    if(meta)meta.innerHTML=`<span class="frameNo">FRAME ${pad((i+1)*45,4)}</span> · `+meta.textContent;
+    card.style.opacity=0;
+    requestAnimationFrame(()=>{const f0=performance.now();
+      (function anim(now){const f=(now-f0)/1000*FPS,s=spring(f,i*4);
+        card.style.opacity=Math.min(1,s);
+        card.style.transform=`translateY(${(1-s)*46}px) rotateX(${(1-s)*14}deg)`;
+        if(s<0.995)requestAnimationFrame(anim);else card.style.transform=""})(performance.now())});
+  });
+};
+render("All");
+
+/* card 3D tilt following pointer */
+document.getElementById("grid").addEventListener("pointermove",e=>{
+  const card=e.target.closest(".card");if(!card)return;
+  const r=card.getBoundingClientRect();
+  const rx=((e.clientY-r.top)/r.height-.5)*-10, ry=((e.clientX-r.left)/r.width-.5)*12;
+  card.style.transform=`perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-6px)`;
+});
+document.getElementById("grid").addEventListener("pointerout",e=>{
+  const card=e.target.closest(".card");if(card)card.style.transform="";
+});
+
+/* master frame loop: HUD, scrubber, ring rotation with spring intro */
+const frameEl=document.getElementById("frameNo"),tcEl=document.getElementById("tc"),scrub=document.getElementById("scrub");
+(function loop(now){
+  const frame=Math.floor((now-startTime)/1000*FPS);
+  frameEl.textContent=pad(frame%10000,4); tcEl.textContent=timecode(frame);
+  const max=document.documentElement.scrollHeight-innerHeight;
+  scrub.style.width=(max>0?scrollY/max*100:0)+"%";
+  if(!dragging){dragX+=vel;vel+=(0.25-vel)*0.02}
+  const intro=spring(frame,0), tilt=interpolate(frame,0,60,18,8);
+  ring.style.transform=`translateY(${(1-intro)*70}px) rotateX(${tilt+(my-.5)*-10}deg) rotateY(${dragX+(mx-.5)*14}deg) scale(${0.82+intro*0.18})`;
+  requestAnimationFrame(loop);
+})(performance.now());
+
+</script>
+</body>
+</html>

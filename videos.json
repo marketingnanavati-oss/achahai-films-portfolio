@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Car Delivery Celebration",
+    "category": "Automotive",
+    "duration": 51,
+    "src": "videos/video-01.mp4",
+    "poster": "thumbs/video-01.jpg",
+    "size_mb": 5.0
+  },
+  {
+    "id": 2,
+    "title": "Luxury Car Showcase",
+    "category": "Automotive",
+    "duration": 52,
+    "src": "videos/video-02.mp4",
+    "poster": "thumbs/video-02.jpg",
+    "size_mb": 9.5
+  },
+  {
+    "id": 3,
+    "title": "MG Showcase Close-Up",
+    "category": "Automotive",
+    "duration": 52,
+    "src": "videos/video-03.mp4",
+    "poster": "thumbs/video-03.jpg",
+    "size_mb": 6.5
+  },
+  {
+    "id": 4,
+    "title": "Red SUV Delivery",
+    "category": "Automotive",
+    "duration": 35,
+    "src": "videos/video-04.mp4",
+    "poster": "thumbs/video-04.jpg",
+    "size_mb": 4.2
+  },
+  {
+    "id": 5,
+    "title": "Toyota Delivery Day",
+    "category": "Automotive",
+    "duration": 51,
+    "src": "videos/video-05.mp4",
+    "poster": "thumbs/video-05.jpg",
+    "size_mb": 4.7
+  },
+  {
+    "id": 6,
+    "title": "New Car Unveil",
+    "category": "Automotive",
+    "duration": 28,
+    "src": "videos/video-06.mp4",
+    "poster": "thumbs/video-06.jpg",
+    "size_mb": 2.9
+  },
+  {
+    "id": 7,
+    "title": "Super Sandwich Co. Crew Reel",
+    "category": "Food",
+    "duration": 17,
+    "src": "videos/video-07.mp4",
+    "poster": "thumbs/video-07.jpg",
+    "size_mb": 1.7
+  },
+  {
+    "id": 8,
+    "title": "Nandi Food Reel",
+    "category": "Food",
+    "duration": 22,
+    "src": "videos/video-08.mp4",
+    "poster": "thumbs/video-08.jpg",
+    "size_mb": 1.9
+  },
+  {
+    "id": 9,
+    "title": "Celebration Cake Reel",
+    "category": "Food",
+    "duration": 33,
+    "src": "videos/video-09.mp4",
+    "poster": "thumbs/video-09.jpg",
+    "size_mb": 4.0
+  },
+  {
+    "id": 10,
+    "title": "Creator Title Reel",
+    "category": "Food",
+    "duration": 18,
+    "src": "videos/video-10.mp4",
+    "poster": "thumbs/video-10.jpg",
+    "size_mb": 1.7
+  },
+  {
+    "id": 11,
+    "title": "Navratri Stage Highlights",
+    "category": "Events",
+    "duration": 12,
+    "src": "videos/video-11.mp4",
+    "poster": "thumbs/video-11.jpg",
+    "size_mb": 1.5
+  },
+  {
+    "id": 12,
+    "title": "Navratri Live Crowd",
+    "category": "Events",
+    "duration": 19,
+    "src": "videos/video-12.mp4",
+    "poster": "thumbs/video-12.jpg",
+    "size_mb": 2.2
+  },
+  {
+    "id": 13,
+    "title": "Pathujan Festival Drums",
+    "category": "Events",
+    "duration": 22,
+    "src": "videos/video-13.mp4",
+    "poster": "thumbs/video-13.jpg",
+    "size_mb": 2.9
+  },
+  {
+    "id": 14,
+    "title": "Award Felicitation",
+    "category": "Events",
+    "duration": 43,
+    "src": "videos/video-14.mp4",
+    "poster": "thumbs/video-14.jpg",
+    "size_mb": 4.3
+  },
+  {
+    "id": 15,
+    "title": "Beach Travel Reel",
+    "category": "Lifestyle",
+    "duration": 31,
+    "src": "videos/video-15.mp4",
+    "poster": "thumbs/video-15.jpg",
+    "size_mb": 3.8
+  }
+]
